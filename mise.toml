@@ -1,0 +1,26 @@
+[tools]
+rust = "latest"
+
+[tasks.run]
+description = "Run the SMTP tester in debug mode"
+run = "cargo run"
+
+[tasks.build]
+description = "Build an optimized, stripped release binary"
+run = "cargo build --release"
+
+[tasks.test]
+description = "Run unit and integration tests"
+run = "cargo test"
+
+[tasks.check]
+description = "Type-check the project"
+run = "cargo check"
+
+[tasks.clippy]
+description = "Lint with clippy"
+run = "cargo clippy --all-targets -- -D warnings"
+
+[tasks.fmt]
+description = "Format Rust sources"
+run = "cargo fmt --all"
