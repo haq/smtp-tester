@@ -20,14 +20,3 @@ mise run test     # Run unit & loopback SMTP server tests
 mise run clippy   # Lint with clippy (-D warnings)
 mise run build    # Build optimized, stripped release binary (target/release/smtp-tester)
 ```
-
-## Cross-Platform Builds (GitHub Actions)
-
-[`.github/workflows/build.yml`](.github/workflows/build.yml) automatically lints, tests, and builds standalone binaries for **Windows (`x86_64`)**, **macOS (`arm64`)**, and **Linux (`x86_64`)** on every push to `main`, pull request, manual trigger (`workflow_dispatch`), and version tag (`v*`).
-
-- **Download artifacts:** Open any workflow run in GitHub Actions to grab the compiled binaries.
-- **Publish a release:** Tag a version and push it to attach all binaries + `SHA256SUMS.txt` to a GitHub Release:
-  ```sh
-  git tag v0.1.0
-  git push origin v0.1.0
-  ```
