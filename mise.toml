@@ -1,5 +1,5 @@
 [tools]
-rust = "latest"
+rust = { version = "latest", profile = "default", components = "clippy,rustfmt" }
 
 [tasks.run]
 description = "Run the SMTP tester in debug mode"
